@@ -12,8 +12,8 @@ assignments/assignment_06/scripts/data/
 slurm-*.out
 
 # Assignment 7 data and large alignment files
-assignments/assignment_07/data/raw/
-assignments/assignment_07/data/clean/
-assignments/assignment_07/data/dog_reference/
+assignments/assignment_07/data/raw
+assignments/assignment_07/data/clean
+assignments/assignment_07/data/dog_reference
 *.sam
 *.bam

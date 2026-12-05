@@ -2,15 +2,19 @@
 set -euo pipefail
 
 THREADS=${SLURM_CPUS_PER_TASK:-4}
-mkdir -p ./data/clean
+DATA=${A7_DATA:-/sciclone/scr10/$USER/assignment_7}
+RAW=$DATA/raw
+CLEAN=$DATA/clean
+
+mkdir -p "$CLEAN" ./output
 
 # loop through forward reads only; reverse and output names are built from it
-for FWD_IN in ./data/raw/*_1.fastq.gz
+for FWD_IN in "$RAW"/*_1.fastq.gz
 do
 REV_IN=${FWD_IN/_1.fastq.gz/_2.fastq.gz}
-FWD_OUT=${FWD_IN/raw/clean}
-REV_OUT=${REV_IN/raw/clean}
 ACC=$(basename "$FWD_IN" _1.fastq.gz)
+FWD_OUT=$CLEAN/${ACC}_1.fastq.gz
+REV_OUT=$CLEAN/${ACC}_2.fastq.gz
 
 echo "cleaning ${ACC}"
 fastp --in1 "$FWD_IN" --in2 "$REV_IN" --out1 "$FWD_OUT" --out2 "$REV_OUT" \

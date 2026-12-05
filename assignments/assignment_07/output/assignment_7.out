@@ -1,2 +1,41 @@
+data directory: /sciclone/scr10/caschaefers/assignment_7
 a7-dogdna already exists, skipping install
 downloading SRR32618710
+downloading SRR32618735
+downloading SRR32618739
+downloading SRR32618790
+downloading SRR32618817
+downloading SRR32618819
+downloading SRR32618825
+downloading SRR32618837
+downloading SRR32618842
+downloading SRR32618859
+downloading SRR32618875
+Archive:  dog_genome.zip
+  inflating: tmp/README.md           
+  inflating: tmp/ncbi_dataset/data/assembly_data_report.jsonl  
+  inflating: tmp/ncbi_dataset/data/GCF_011100685.1/GCF_011100685.1_UU_Cfam_GSD_1.0_genomic.fna  
+  inflating: tmp/ncbi_dataset/data/dataset_catalog.json  
+  inflating: tmp/md5sum.txt          
+cleaning SRR32618710
+cleaning SRR32618735
+cleaning SRR32618739
+cleaning SRR32618790
+cleaning SRR32618817
+cleaning SRR32618819
+cleaning SRR32618825
+cleaning SRR32618837
+cleaning SRR32618842
+cleaning SRR32618859
+cleaning SRR32618875
+mapping SRR32618710
+mapping SRR32618735
+mapping SRR32618739
+mapping SRR32618790
+mapping SRR32618817
+mapping SRR32618819
+mapping SRR32618825
+mapping SRR32618837
+mapping SRR32618842
+mapping SRR32618859
+mapping SRR32618875
